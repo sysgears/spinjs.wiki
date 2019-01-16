@@ -13,10 +13,10 @@
 
 ## Contact SpinJS Developers
 
-* [Gitter channel]: https://gitter.im/sysgears/spinjs
-* [GitHub issues]: https://github.com/sysgears/spinjs/issues
-* [skype]: http://hatscripts.com/addskype?sysgears
-* [all-contributors]: https://github.com/kentcdodds/all-contributors
+* [Gitter channel]
+* [GitHub issues]
+* [Skype]
+* [All Contributors]
 
 ## License
 
@@ -29,5 +29,5 @@
 [Gitter channel]: https://gitter.im/sysgears/spinjs
 [GitHub issues]: https://github.com/sysgears/spinjs/issues
 [skype]: http://hatscripts.com/addskype?sysgears
-[all-contributors]: https://github.com/kentcdodds/all-contributors
+[all contributors]: https://github.com/kentcdodds/all-contributors
 [MIT]: LICENSE
