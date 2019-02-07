@@ -28,6 +28,7 @@
 
 [Concepts]: https://github.com/sysgears/spinjs/blob/master/docs/concepts.md
 [Configuration]: https://github.com/sysgears/spinjs/blob/master/docs/configuration.md
+[Programmatic Usage]: https://github.com/sysgears/spinjs/blob/master/docs/programmatic.md
 [How SpinJS Works]: https://github.com/sysgears/spinjs/blob/master/docs/howSpinWorks.md
 [SpinJS Scripts]: https://github.com/sysgears/spinjs/blob/master/docs/scripts.md
 [Gitter channel]: https://gitter.im/sysgears/spinjs
