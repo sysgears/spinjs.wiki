@@ -7,6 +7,10 @@
 
 * [Configuration]
 
+## SpinJS Programmatic Usage
+
+* [Programmatic Usage]
+
 ## SpinJS Scripts and Options
 
 * [SpinJS Scripts]
